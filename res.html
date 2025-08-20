@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lalit Kumar Pathak - Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9fafb;
+      color: #111827;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+      header {
+      background: #2563eb;
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      position: relative;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.2rem;
+      min-height: 24px;
+    }
+    .contact-info {
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+    nav {
+      background: #1e40af;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #93c5fd;
+    }
+    section {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+    section h2 {
+      color: #2563eb;
+      margin-bottom: 1rem;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-bottom: 1.5rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    footer {
+      text-align: center;
+      background: #2563eb;
+      color: white;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      margin-top: 1rem;
+      transition: transform 0.2s, background 0.3s;
+    }
+    button:hover {
+      background: #1e40af;
+      transform: scale(1.05);
+    }
+    /* Back to top button */
+    #topBtn {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 45px;
+      height: 45px;
+      font-size: 20px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: background 0.3s;
+    }
+    #topBtn:hover {
+      background: #1e40af;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+  <img src="myphoto.jpg" alt="Lalit Kumar Pathak" 
+       style="width:150px;height:150px;border-radius:50%;object-fit:cover;
+              border:4px solid white;box-shadow:0 4px 12px rgba(0,0,0,0.2);">
+  <h1>Lalit Kumar Pathak 👋</h1>
+  <p id="typing"></p>
+  <div class="contact-info">
+    📧 lalitkumar90453763@gmail.com | 📞 +91 9045376318 | 📍 Mathura, UP, India
+  </div>
+</header>
+
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        Motivated and passionate B.Tech student specializing in Computer Science & Artificial Intelligence. 
+        Skilled in Python, C, SQL, OOP, and Java. 
+        Eager to apply skills in internship roles and contribute to innovative solutions.
+      </p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <p><strong>B.Tech in Computer Science and Artificial Intelligence</strong><br>
+      Greater Noida Institute of Technology, Greater Noida<br>
+      Expected: May 2026</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <p><strong>Technical:</strong> Python, C/C++, SQL, JavaScript (Basics), HTML, CSS, OOP, DSA (Java)</p>
+      <p><strong>Personal:</strong> Teamwork, Time Management, Adaptability, Communication Skills, Willingness to Learn</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>Resume Builder Web App</h3>
+      <p>Developed with HTML, CSS, JS, and Python. A responsive tool to generate resumes.</p>
+    </div>
+    <div class="card">
+      <h3>IoT Smart Parking System</h3>
+      <p>Designed an IoT-based system for detecting and displaying available parking spaces.</p>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements & Certification</h2>
+    <div class="card">
+      <p>C & C++ Programming – E & ICT Academy, IIT Kanpur (Sep–Dec 2024)</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card" style="text-align: center;">
+      <p>Let’s connect and build something cool together!</p>
+      <button onclick="alert('Email me at: lalitkumar90453763@gmail.com')">Say Hi 👋</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Lalit Kumar Pathak | All Rights Reserved</p>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="topBtn" onclick="window.scrollTo({top:0, behavior:'smooth'});">↑</button>
+
+  <script>
+    // Typing effect
+    const text = "Full-Stack Developer | Data Science Enthusiast | AI Explorer";
+    let i = 0;
+    function typeWriter() {
+      if (i < text.length) {
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, 80);
+      }
+    }
+    window.onload = typeWriter;
+
+    // Back to top button show/hide
+    const topBtn = document.getElementById("topBtn");
+    window.onscroll = function() {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        topBtn.style.display = "block";
+      } else {
+        topBtn.style.display = "none";
+      }
+    };
+  </script>
+
+</body>
+</html>
